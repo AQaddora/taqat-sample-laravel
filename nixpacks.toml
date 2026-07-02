@@ -1,0 +1,8 @@
+[phases.install]
+cmds = [
+  "mkdir -p /var/log/nginx && mkdir -p /var/cache/nginx",
+  "composer install --no-scripts --no-dev --optimize-autoloader --no-interaction --ignore-platform-reqs"
+]
+
+[phases.build]
+cmds = []
